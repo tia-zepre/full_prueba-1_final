@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<title>Carrito de Compras</title>
+<link rel='stylesheet' href='styles.css'>
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="../logo pasteleria.png" type="image/x-icon">
+</head>
+<body>
+   <header id="header"></header>
+
+    <main>
+        <section id='carrito'>
+            <h2>My Carrito de Compras</h2>
+            <div class="divCarrito">
+                <div class="divtable">
+                    <div>
+                    <table class="tableCarrito">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cantidad</th>
+                                <th>Precio Unitario</th>
+
+                            </tr>
+                            
+                        
+                        </thead>
+
+                       <!-- Producto 1 -->
+                        <tr>
+                            <td>Torta Cuadrada de Chocolate</td>
+                            <td><input type="number" value="1" min="1" max="99" onclick=" recalcularCarrito()"></td>
+                            <td class="precio">$45000</td>
+                            <td><button class="eliminarFila" onclick="eliminarFila(this); recalcularCarrito()">Eliminar</button></td>
+                        </tr>
+
+                        <!-- Producto 2 -->
+                        <tr>
+                            <td>Mousse de Chocolate</td>
+                            <td><input type="number" value="1" min="1" max="99" onclick=" recalcularCarrito()"></td>
+                            <td class="precio">$5000</td>
+                            <td><button class="eliminarFila" onclick="eliminarFila(this); recalcularCarrito()">Eliminar</button></td>
+                        </tr>
+
+                        <!-- Producto 3 -->
+                        <tr>
+                            <td>Tarta de Santiago</td>
+                            <td><input type="number" value="1" min="1" max="99" onclick=" recalcularCarrito()"></td>
+                            <td class="precio">$6000</td>
+                            <td><button class="eliminarFila" onclick="eliminarFila(this); recalcularCarrito()">Eliminar</button></td>
+                        </tr>
+
+                    </table>
+                    <center>
+                        <button onclick="vaciarCarro(this)">Vaciar Carrito</button>
+                    </center>
+                    </div>
+                </div>
+                <div class="divtotal">
+                    <center>
+                        <p id="subtotal">Subtotal: $56.000</p>
+
+                        <input type="descuento" placeholder="Ingrese Codigo"><button onclick=" recalcularCarrito()">Aplicar Dcto</button>
+                         
+                        <p id="envio">Envío: $3.000</p>
+                        
+                       
+                        <label for="fechaEntrega">Seleccione su fecha de entrega:</label><br>
+                        <select id="fechaEntrega" name="fechaEntrega">
+                            <option value="13-09-2025">13/09/2025</option>
+                            <option value="14-09-2025">14/09/2025</option>
+                            <option value="15-09-2025">15/09/2025</option>
+                        </select>
+                        <strong><p id="total">Total: $59.000</p></strong>
+                        <button class="btnpagar" onclick="alert('Está pagando su compra'),window.location.href='seguimiento.html'">Pagar</button>
+                        
+                    </center>
+                    
+                    
+                    
+                </div>
+            </div>
+            
+                
+           
+            
+        </section>
+    </main>
+    <footer>
+        <p> 2025 Pastelería Mil Sabores</p>
+    </footer>
+    <script src='scripts.js'></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</body>
+</html>

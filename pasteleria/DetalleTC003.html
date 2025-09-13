@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<title>Detalle de Producto</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="../logo pasteleria.png" type="image/x-icon">
+</head>
+<body>
+    <header id="header"></header>
+    <main>
+        <center>
+         <section class="detalle-producto">
+            <div class="imagen-detalle">
+                <img src="../productos/torta circular vainilla.jpg" alt="Torta Circular de Vainilla">
+            </div>
+
+            <div class="info-detalle">
+                <h2>Torta Circular de Vainilla</h2>
+                <p>Código: <strong>TC003</strong></p>
+                <p>Bizcocho de vainilla clásico relleno con crema pastelera y cubierto con un glaseado dulce, perfecto para cualquier ocasión.</p>
+                <p><strong>$40.000 CLP</strong></p>
+
+                <!-- Campo para personalizar mensaje -->
+                 
+                <div class="mensaje">
+                    <label for="mensajePersonalizado">Mensaje personalizado:</label><br><br>
+                    <input type="text" id="mensajePersonalizado" placeholder="Escribe tu mensaje para la torta">
+
+                    <!-- Botón Agregar al carrito -->
+                    <button id="agregarCarrito">Agregar al carrito</button>
+                </div>
+                
+
+                <div class="reseñas">
+                    <h3>Deja tu reseña:</h3>
+                    <textarea id="resenaInput" placeholder="Escribe tu reseña aquí..."></textarea>
+                    <button onclick="guardarResena()">Enviar reseña</button>
+
+                    <h3>Historial de reseñas:</h3>
+                    <div id="resenas">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        </center>
+    </main>
+    <footer>
+        <p> 2025 Pastelería Mil Sabores</p>
+    </footer>
+    <script src='scripts.js'></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</body>
+</html>
